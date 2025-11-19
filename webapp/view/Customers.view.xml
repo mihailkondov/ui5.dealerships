@@ -1,0 +1,7 @@
+<mvc:View controllerName="com.dealerships.controller.Customers"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="idCustomersPage" title="{i18n>title}">
+        <Title text="CUSTOMERS PAGE"></Title>
+    </Page>
+</mvc:View>

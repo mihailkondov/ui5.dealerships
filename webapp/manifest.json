@@ -53,7 +53,7 @@
     }
   },
   "sap.ui5": {
-    "flexEnabled": true,
+    "flexEnabled": false,
     "dependencies": {
       "minUI5Version": "1.142.1",
       "libs": {
@@ -94,8 +94,7 @@
         "type": "View",
         "viewType": "XML",
         "path": "com.dealerships.view",
-        "async": true,
-        "viewPath": "com.dealerships.view"
+        "async": true
       },
       "routes": [
         {
@@ -104,12 +103,21 @@
           "target": [
             "TargetHome"
           ]
+        },
+        {
+          "name": "Customers",
+          "pattern": "customers",
+          "target":[ "TargetCustomers"]
         }
       ],
       "targets": {
         "TargetHome": {
           "id": "Home",
           "name": "Home"
+        },
+        "TargetCustomers" : {
+          "id": "Customers",
+          "name": "Customers"
         }
       }
     },
